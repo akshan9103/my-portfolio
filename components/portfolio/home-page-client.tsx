@@ -23,7 +23,7 @@ export default function HomepageClient() {
                 </p>
             </div>
             <div className="flex flex-row gap-2.5 px-12 py-2.5 w-full h-auto align-middle items-center justify-center">
-                <a href="https://drive.google.com/file/d/1SNXynw5jAKr0P6UCAON2YLLnJj1AduLC/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                <a href={process.env.NEXT_PUBLIC_RESUME_URL} target="_blank" rel="noopener noreferrer">
                   <Button variant="primary"> Resume </Button>
                 </a>
                 <a href="#Contact">
