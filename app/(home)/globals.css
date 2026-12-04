@@ -10,8 +10,8 @@
   --color-foreground: var(--foreground);
 
   --font-sans: var(--font-ibm-plex);
-  --font-iosevka: var(--font-iosevka);
-  --font-mono: var(--font-iosevka-mono);
+  --font-iosevka: var(--font-iosevka) , sans-serif;
+  --font-mono: var(--font-iosevka-mono), monospace;
   --font-jaro: var(--font-jaro);
 }
 

@@ -10,7 +10,7 @@ import { NavBar } from "@/components/portfolio/nav-bar";
 
 export default function HomepageClient() {
   return (
-    <main className='flex flex-col px-10 bg-white w-full h-auto gap-14'>
+    <main className='flex flex-col px-10 text-black bg-white w-full h-auto gap-14'>
       <NavBar />
         <section id="Hero" className='flex flex-col gap-2.5 px-12 py-2.5 w-full h-lvh justify-center items-center'>
             <h2> // HELLO I'M </h2>

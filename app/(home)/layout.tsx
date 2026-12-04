@@ -54,7 +54,7 @@ export default function RootLayout({
         antialiased
       `}
     >
-      <body className="min-h-screen flex flex-col">
+      <body className="min-h-screen text-black flex flex-col">
         {children}
       </body>
     </html>
